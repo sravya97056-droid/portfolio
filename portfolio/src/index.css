@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+}
+
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
